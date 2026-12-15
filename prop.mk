@@ -34,7 +34,14 @@
     vendor.hw.fm.init=0 \
     vendor.rild.libpath=/vendor/lib64/libril-qc-qmi-1.so \
 	ro.vendor.extension_library=libqti-perfd-client.so \
-	vendor.vidc.disable.split.mode=1
+	vendor.vidc.disable.split.mode=1 \
+    vendor.video.disable.ubwc=1 \
+    vendor.mm.enable.qcom_parser=4194031 \
+    media.msm8956hw=0 \
+    mm.enable.smoothstreaming=true \
+    mmp.enable.3g2=true \
+    media.aac_51_output_enabled=true \
+    media.settings.xml=/vendor/etc/media_profiles_vendor.xml
 
     # Audio
     PRODUCT_PROPERTY_OVERRIDES += \
