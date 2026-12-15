@@ -325,15 +325,12 @@ PRODUCT_PACKAGES += \
 
 # Power
 PRODUCT_PACKAGES += \
-    android.hardware.power-service-qti \
-	power.qcom
-	
+    android.hardware.power-service.gm8-libperfmgr \
+    android.hardware.power.stats@1.0-service.mock
+
 # Perf
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.perf@1.0.vendor
-	
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/powerhint.xml:system/etc/powerhint.xml
 	
 # Health HAL
 PRODUCT_PACKAGES += \
@@ -391,7 +388,9 @@ PRODUCT_PACKAGES += \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    hardware/google/interfaces \
+    hardware/google/pixel
 	
 # TextClassifier smart selection model files
 PRODUCT_PACKAGES += \

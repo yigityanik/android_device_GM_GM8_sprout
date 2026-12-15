@@ -165,7 +165,7 @@ TARGET_PER_MGR_ENABLED := true
 # Power
 TARGET_HAS_NO_WLAN_STATS := true
 TARGET_USES_INTERACTION_BOOST := true
-TARGET_TAP_TO_WAKE_NODE := "/proc/android_touch/SMWP"
+TARGET_TAP_TO_WAKE_NODE := /proc/android_touch/SMWP
 
 # Qualcomm Hardware
 BOARD_USES_QCOM_HARDWARE := true
