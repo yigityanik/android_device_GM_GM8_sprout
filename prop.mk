@@ -93,6 +93,7 @@
     persist.demo.hdmirotationlock=false \
     debug.enable.sglscale=1 \
     debug.sf.recomputecrop=0 \
+    debug.sf.vsync_reactor=0 \
     sdm.debug.disable_skip_validate=1 \
     vendor.display.enable_default_color_mode=1 \
     vendor.gralloc.enable_fb_ubwc=1 \
