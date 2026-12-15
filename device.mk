@@ -331,10 +331,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
-# Perf
-PRODUCT_PACKAGES += \
-    vendor.qti.hardware.perf@1.0.vendor
-	
 # Health HAL
 PRODUCT_PACKAGES += \
     android.hardware.health@2.0-impl \
