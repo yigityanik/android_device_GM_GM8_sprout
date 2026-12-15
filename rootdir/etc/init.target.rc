@@ -160,6 +160,13 @@ service audiod /system/vendor/bin/audiod
 
 on boot
     start rmt_storage
+
+    # cpuset setup
+    write /dev/cpuset/foreground/cpus 0-7
+    write /dev/cpuset/top-app/cpus 0-7
+    write /dev/cpuset/background/cpus 4-7
+    write /dev/cpuset/system-background/cpus 4-7
+    write /dev/cpuset/restricted/cpus 4-7
     insmod /system/lib/modules/adsprpc.ko
     # enable sched boost in order to schedule tasks on perf cluster
     write /proc/sys/kernel/sched_boost 1
