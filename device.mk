@@ -323,10 +323,6 @@ PRODUCT_PACKAGES += \
     libOmxVenc \
     libstagefrighthw
 
-# Enable Codec 2.0
-PRODUCT_PACKAGES += \
-    libstagefright_ccodec
-
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service-qti \
