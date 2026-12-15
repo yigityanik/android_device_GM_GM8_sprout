@@ -255,6 +255,7 @@ PRODUCT_PACKAGES += \
     libdisplayconfig \
     liboverlay \
     libqdMetaData.system \
+    libqdMetaData.vendor \
     libgenlock \
     libtinyxml
 	
