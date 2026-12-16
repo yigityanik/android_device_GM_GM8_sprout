@@ -84,17 +84,15 @@
     # Graphics
     PRODUCT_PROPERTY_OVERRIDES += \
     debug.sf.enable_hwc_vds=1 \
-    debug.sf.hw=0 \
+    debug.sf.hw=1 \
     debug.sf.latch_unsignaled=1 \
-    debug.egl.hw=0 \
+    persist.demo.hdmirotationlock=false \
     persist.hwc.mdpcomp.enable=true \
     debug.mdpcomp.logs=0 \
     dev.pm.dyn_samplingrate=1 \
-    persist.demo.hdmirotationlock=false \
     debug.enable.sglscale=1 \
     debug.sf.recomputecrop=0 \
     debug.sf.vsync_reactor=0 \
-    sdm.debug.disable_skip_validate=1 \
     vendor.display.enable_default_color_mode=1 \
     vendor.gralloc.enable_fb_ubwc=1 \
     debug.sf.use_phase_offsets_as_durations=1 \
@@ -104,9 +102,7 @@
     debug.sf.early.app.duration=18500000 \
     debug.sf.earlyGl.sf.duration=15500000 \
     debug.sf.earlyGl.app.duration=22500000 \
-    vendor.display.disable_skip_validate=1 \
-    ro.qualcomm.cabl=0 \
-    ro.vendor.display.cabl=2
+    ro.surface_flinger.max_frame_buffer_acquired_buffers=3
 
     # Enabling ADB
     PRODUCT_PROPERTY_OVERRIDES += \
