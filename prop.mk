@@ -102,7 +102,8 @@
     debug.sf.early.app.duration=18500000 \
     debug.sf.earlyGl.sf.duration=15500000 \
     debug.sf.earlyGl.app.duration=22500000 \
-    ro.surface_flinger.max_frame_buffer_acquired_buffers=3
+    ro.surface_flinger.max_frame_buffer_acquired_buffers=3 \
+    persist.sys.sf.disable_blurs=1
 
     # Enabling ADB
     PRODUCT_PROPERTY_OVERRIDES += \
