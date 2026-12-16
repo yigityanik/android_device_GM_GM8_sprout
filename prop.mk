@@ -97,6 +97,13 @@
     sdm.debug.disable_skip_validate=1 \
     vendor.display.enable_default_color_mode=1 \
     vendor.gralloc.enable_fb_ubwc=1 \
+    debug.sf.use_phase_offsets_as_durations=1 \
+    debug.sf.late.sf.duration=12500000 \
+    debug.sf.late.app.duration=22500000 \
+    debug.sf.early.sf.duration=16000000 \
+    debug.sf.early.app.duration=18500000 \
+    debug.sf.earlyGl.sf.duration=15500000 \
+    debug.sf.earlyGl.app.duration=22500000 \
     vendor.display.disable_skip_validate=1 \
     ro.qualcomm.cabl=0 \
     ro.vendor.display.cabl=2
